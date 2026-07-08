@@ -2,7 +2,8 @@
 Aqui deixo os meus materiais e atividades realizadas durante o curso de desenvolvedor front-end do Transforme-se do Serasa Experian
 
 ## Conteúdos
-Durante os primeiros meses de curso desenvolvi habilidades cruciais em duas linguagens diferentes, uma acompanhada da outra.
+Durante os primeiros meses conheci ferramentas de pesquisa e auxílio, como o: Visual Studio Code (VS Code), Color Palette e W3Schools. 
+Também aprendi linguagens como **HTML** e **CSS**.
 
 ### HTML
 - O que são tags
@@ -16,3 +17,5 @@ Durante os primeiros meses de curso desenvolvi habilidades cruciais em duas ling
 - Classes
 - Cards
 - Teoria das cores
+
+Conheci atalhos no teclado que deixam a hora de desenvolver mais rápido.
