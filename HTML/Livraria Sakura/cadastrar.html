@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Sakura - Início</title>
+</head>
+<body>
+    <p>
+        <h1> Livraria Sakura </h1>
+        Os melhores mangás de São Carlos região!!
+    </p>
+
+ <p>
+    <br/>
+    <a href="./index.html">Início</a>
+    <br/>
+ 
+        <a href="./entrar.html">Entrar</a> /
+        <a href="./cadastrar.html" >Cadastrar</a>
+        <br/>
+    <a href="./contato.html">Contato</a>
+
+</p>
+    <hr/>
+
+    <h2>Cadastre-se</h2>
+    <p>Crie uma conta para poder comprar nossos mangás e aproveitar nossas promoções!</p>
+    <p>Você já tem uma conta? acesse o painel de login <a href="./entrar.html" > clicando aqui! </a></p>
+
+    <h3> Informações pessoais </h3>
+    
+    <form>
+        <p>Nome completo
+            <br/>
+             <input required size="30" />
+        </p>
+       
+        <p>
+            Data de nascimento
+            <br/>
+            <input required type="date" />
+
+        </p>
+
+        <p> Endereço </p>
+        <input required placeholder="Rua" />
+         <input type required placeholder="Número"/> 
+         <input required placeholder="Bairro" />
+
+        <p><strong> Você está se cadastrando para: </strong></p>
+        <input checked required type="radio" name="para" />Comprar livros
+        <br/>
+        <input required type="radio" name="para"/>Vender livros
+        <br/>
+        <input required type="radio" name="para" />Trocar livros
+
+        <p><strong>Dados de login</strong></p>
+
+    <p>
+        E-mail
+        <br>
+        <input type="email" required />
+    </p>        
+
+    <p>
+
+        Senha
+        <br/>
+        <input type="password" required minlength="8" />
+
+    </p>
+
+    <input type="checkbox"/> Quero receber promoções no meu e-mail
+    <br/>
+    <br/>
+    <button formaction="./cadastrosucedido.html" type="submit" >Salvar e continuar</button>
+
+    </form>
+
+</body>
+</html>

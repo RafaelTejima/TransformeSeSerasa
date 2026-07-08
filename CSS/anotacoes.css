@@ -1,0 +1,24 @@
+.anotacoes{
+    color: red; /*muda a cor da letra*/
+    font-size: 25px ; /*muda o tamanho do texto*/
+    background-color: #00FFFF ; /*muda a cor do fundo*/
+    text-align: center; /* Posiciona o texto */
+    width: 300px ; /* muda a largura/tamanho das coisas */
+    border: 2px solid #000000 ; /* Cria borda */
+    margin: 20px ; /* determina o espaçamento por fora */
+    padding: 20px ; /* determina o espaçamento por dentro */
+    border: solid #00FFFF; /* define a borda '-' */
+    border-radius: 20px ; /* arredonda a borda do botão ou do background (se tiver cor) */
+    cursor: pointer; /* Determina o estilo do cursor quando estiver sobre um botão ou demais */
+    font-family: 'Courier New', Courier, monospace; /* define a fonte do site */
+
+    /* é possível incluir duas classes na mesma div ou tag  */
+    /* é possível duplicar o seletor e incluir a tag que deseja modificar */
+
+    box-shadow: 1px 2px 3px #000000; /* cria sombreamento na margin */
+    font-weight: bold; /* deixa o texto em negrito, ou em letras mais finas */
+    gap: 100px; /* define o espaço entre os cards */
+    justify-content: center; /* aproveita o espaço para organizar os cards */
+
+}
+

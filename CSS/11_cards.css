@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color: #F5F5F5;
+    font-family: "Roboto", sans-serif;
+    color: #444444;
+}
+
+.deck{
+    display: flex;
+    justify-content: space-around;
+}
+
+.card{
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    box-shadow: 1px 2px 3px #D4D4D4 ;
+    width: 300px;
+}
+
+.card-corpo{
+    padding: 20px;
+    padding-top: 0;
+}
+
+.card-imagem{
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.card-categorias{
+    font-size: 10px;
+    color: #D1D1D1;
+}
+
+.card-titulo{
+    color: #000000;
+    margin-top: 2px;
+}
+
+.card-descricao{
+    margin-top: -12px;
+}
+
+.card-botao{
+    background-color: #C5B3D3 ;
+    color: #FFFFFF;
+    border: solid;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.capsula{
+   background-color: #FFE2E2;
+    color: #df9c9c;
+    border: solid #FFE2E2 ;
+    border-radius: 20px;
+    width: fit-content;
+    padding: 2px 2px ;
+    font-size: 12px;
+    margin: 0px;
+}

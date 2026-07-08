@@ -1,0 +1,67 @@
+.fundo{
+    background-color: #D0E7E6;
+}
+
+.titulo{
+    color: #293681;
+    font-size: 35px ;   
+     font-family: "Roboto", sans-serif;
+}
+
+.subtitulo{
+    color:#4274D9 ;
+    font-size: 25px ;
+     font-family: "Roboto", sans-serif;
+}
+
+.texto_apresentacao{
+    color: #4274D9;
+    font-family: "Roboto", sans-serif;
+}
+
+.cabecalho{
+    background-color: #95CCDD;
+    text-align: center  ;
+}
+
+.menu{
+    text-align: center;
+     font-family: "Roboto", sans-serif;
+}
+
+.secao{
+    text-align: center;
+    color: #4274D9;
+    font-size: 28px ;
+     font-family: "Roboto", sans-serif;
+}
+
+.card{
+    background-color: #95CCDD ;
+    font-family: "Roboto", sans-serif;
+    width: 300px ;
+    text-align: center;
+}
+
+.card_produto{
+    font-size: 20px ;
+    color: #0046d2;
+    text-align: center;
+}
+
+.card_descricao{
+    font-size: 10px ;
+    text-align: left;
+}
+
+.card_preco{
+    color: #0046d2;
+    font-size: 20px ;
+    text-align: left;
+}
+
+.card_botao{
+    text-align: center;
+    background-color: #4274D9;
+    color: white;
+}

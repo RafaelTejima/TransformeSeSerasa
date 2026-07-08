@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu site de entregas</title>
+</head>
+<body>
+    <form>
+
+        <h1>Cadastro de Usuário</h1>
+        <h2>Informações pessoais</h2>
+    
+        <p>Nome Completo: </p>
+        <input required size="40" minlength="10" />
+    
+        <p>Email: </p>
+        <input required type="email" />
+
+        <p>Senha: </p>
+        <input required type="password"/>
+
+        <p>Data de nascimento: </p>
+        <input required type="date"/>
+
+        <p>Interesses: </p>
+        <p><input type="checkbox" />Programação 
+            <br/>
+            <input type="checkbox">Design
+            <br/>
+            <input type="checkbox"/>Análise de Dados
+        </p>
+
+        <h2>Local de entrega </h2>
+        <p>CEP: </p>
+        <input required minlength="9" maxlength="9"/>
+
+        <p>Endereço</p>
+        <input required placeholder="Rua, número, bairro..." size="40" />
+
+        <p>Cidade: </p>
+        <select>
+            <option>São Carlos</option>
+            <option>Araraquara</option>
+            <option>Ribeirão Preto</option>
+            
+        </select>
+
+        <h2>Preferências: </h2>
+        <p>Tipo de entrega:</p>
+
+            <input  checked name="frete" id="PAC" value="PAC" type="radio"/>
+            <label for="PAC" >PAC</label>
+            <br>
+            <input name="frete" id="Sedex" value="Sedex" type="radio"/>
+            <label for="Sedex">Sedex</label>
+            <br>
+            <input name="frete" id="Correios" value="Correios" type="radio"/>
+            <label for="Correios" >Correios</label>
+
+
+        <p>Observações: </p>
+        <textarea></textarea>
+
+        <br/>
+        <br/>
+        <button> Enviar </button>
+    </form>    
+
+</body>
+</html>
