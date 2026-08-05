@@ -27,6 +27,25 @@ body{
     font-weight: bold;
 }
 
+.menu-flutuante{
+    margin-top: 25px;
+    position: fixed;
+    background-color: #FFFFFF;
+    border-radius: 25px;
+    border: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: fit-content;
+}
+
+.menu-flutuante ul{
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+    color: #196052;
+    padding: 0px 15px;
+}
+
 .menu-superior{
     background-color: #0C2824;
     display: flex;
