@@ -44,6 +44,8 @@ body{
     gap: 25px;
     color: #196052;
     padding: 0px 15px;
+    font-weight: bold;
+    font-family: "europa", sans-serif;
 }
 
 .menu-superior{
@@ -68,6 +70,17 @@ body{
 .cabecalho{
     text-align: center;
     padding-top: 100px;
+}
+
+.fundo-preto{
+    background-color: rgba(0, 0, 0, 0.641);
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    
 }
 
 .titulo{
