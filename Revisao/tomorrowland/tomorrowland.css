@@ -48,12 +48,14 @@ body{
 
 .cabecalho{
     text-align: center;
+    padding-top: 100px;
 }
 
 .titulo{
     color: #FFFFFF;
     font-size: 45px;
     margin-bottom: -10px;
+    margin-top: 0px;
 }
 
 .subtitulo{
