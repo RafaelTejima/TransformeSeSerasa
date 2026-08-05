@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color: #777;
+    color: #444;
+    font-family: "Roboto", sans-serif;
+
+}
+
+.header{
+    background-image: url("./imgs/fundoImg.png");
+    height: 725px;
+}
+
+.titulo{
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 72px;
+    margin-bottom: -50px;
+}
+
+.subtitulo{
+    text-align: center;
+    color: #000000;
+    font-size: 45px;
+}

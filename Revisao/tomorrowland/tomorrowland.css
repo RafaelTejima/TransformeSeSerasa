@@ -1,0 +1,80 @@
+@font-face {
+    font-family: europa;
+    src: url('./europa-regular-webfont.ttf');
+}
+
+body{
+    background-color: #444;
+    color: #ffffff;
+    font-family: "europa", sans-serif;
+    margin: 0px;
+}
+
+.video{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+
+.menu-botoes{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.menu-superior{
+    background-color: #0C2824;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+
+.botao-superior{
+    cursor: pointer;
+    border: none;
+    border-radius: 20px;
+    background-color: #243D3A;
+    color: #ffffff;
+    font-family: "europa", sans-serif;
+    font-weight: bold;
+    padding: 10px 10px;
+}
+
+.cabecalho{
+    text-align: center;
+}
+
+.titulo{
+    color: #FFFFFF;
+    font-size: 45px;
+    margin-bottom: -10px;
+}
+
+.subtitulo{
+    color: #ffffff; 
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.data{
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+.registro{
+    border: 1px;
+    color: #ffffff;
+    font-family: "europa", sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 20px;
+    background-color: #145345;
+    padding: 15px 20px;
+    cursor: pointer;
+}
